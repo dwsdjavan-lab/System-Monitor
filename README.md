@@ -6,11 +6,11 @@ Monitor de hardware para Windows, leve, com uma faixa na barra de tarefas. Escri
 
 ## Telas
 
-![Faixa na barra de tarefas](imagens/faixa.png)
+![Faixa na barra de tarefas](faixa.png)
 
-![Painel](imagens/painel.png)
-![Informações do sistema](imagens/informacoes.png)
-![Configurações](imagens/configuracoes.png)
+![Painel](painel.png)
+![Informações do sistema](informacoes.png)
+![Configurações](configuracoes.png)
 
 ## Recursos
 
