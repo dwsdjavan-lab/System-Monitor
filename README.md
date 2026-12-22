@@ -6,10 +6,13 @@ Monitor de hardware para Windows, leve, com uma faixa na barra de tarefas. Escri
 
 ## Telas
 
+
 ![Faixa na barra de tarefas](faixa.png)
 
 ![Painel](painel.png)
+
 ![Informações do sistema](informacoes.png)
+
 ![Configurações](configuracoes.png)
 
 ## Recursos
@@ -28,7 +31,7 @@ Alguns sensores dependem do hardware, do driver e de executar como administrador
 
 1. Baixe `Monitor.cs` e `iniciar-compilador-automatico.bat` na mesma pasta.
 2. Execute o `.bat`.
-3. O programa `MeuMonitorNativo.exe` é gerado na pasta.
+3. O programa `SystemMonitor.exe` é gerado na pasta.
 
 ## FPS (opcional)
 
