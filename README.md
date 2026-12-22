@@ -4,6 +4,12 @@ Monitor de hardware para Windows, leve, com uma faixa na barra de tarefas. Escri
 
 *A lightweight Windows hardware monitor with a taskbar strip. Interface in Portuguese, English and Spanish.*
 
+## Telas
+
+![Painel](imagens/painel.png)
+![Faixa na barra de tarefas](imagens/faixa.png)
+![Configurações](imagens/configuracoes.png)
+
 ## Recursos
 
 - CPU, RAM, GPU e placa-mãe na barra de tarefas (você escolhe o que aparece)
