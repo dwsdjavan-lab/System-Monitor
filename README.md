@@ -33,6 +33,9 @@ Alguns sensores dependem do hardware, do driver e de executar como administrador
 2. Execute o `.bat`.
 3. O programa `SystemMonitor.exe` é gerado na pasta.
 
+## Versão compilada pronta para uso
+https://github.com/dwsdjavan-lab/System-Monitor/releases/tag/v1.7.1
+
 ## FPS (opcional)
 
 A contagem de FPS usa o [PresentMon](https://github.com/GameTechDev/PresentMon), um projeto separado que não acompanha este repositório. Coloque `PresentMon.exe` ao lado do programa e execute como administrador.
